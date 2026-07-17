@@ -11,12 +11,7 @@
 3. **Admin Features**:
    The admin can log in to oversee all aspects of the system. They have access to an Admin Dashboard that displays the total number of doctors, patients, and booked appointments. Additionally, the admin can view recent appointments and manage doctor profiles and their schedules, streamlining the system's functionality.
 
-_This project demonstrates a comprehensive hospital management solution, supporting an intuitive user experience, robust role-specific features, and secure online payments, providing seamless interaction for patients, doctors, and administrators._
 
-**Live Preview** : https://hms-frontend-kappa.vercel.app/
-<br/>
-<br/>
-**Admin/Doctor Portal** : https://hms-admin-nine.vercel.app/
 
 ## Here are some references images
 
