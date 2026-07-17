@@ -18,15 +18,11 @@ const Contact = () => {
         <div className="flex flex-col justify-center items-start gap-6">
           <p className="font-semibold text-xl text-gray-600">OUR OFFICE</p>
           <p className="text-gray-500">
-            Chndrasekharpur <br />
-            Bhubaneswar,Odisha-751024
-          </p>
-          <p className="text-gray-500">
-            Tel:+91 82490-01710 <br />
-            Email: abhijitnanda8249@gmail.com{" "}
+            Tel:+91 12345 67890 <br />
+            Email: tejasgupta1803@gmail.com{" "}
           </p>
           <p className="font-semibold text-lg text-gray-600">
-            CAREERS AT PRESCRIPTO
+            CAREERS AT HMS
           </p>
           <p className="text-gray-500">
             Learn more about our teams and job openings.
